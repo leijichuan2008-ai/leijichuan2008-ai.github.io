@@ -1,44 +1,67 @@
-[
-  {
-    "title": "C语言 · 文本导入示例卷",
-    "subject": "C语言",
-    "kind": "导入整卷",
-    "date": "2026-12-28",
-    "description": "示例：把 title/subject/questions 换成你自己的内容即可。",
-    "questions": [
-      {
-        "qno": "1",
-        "type": "单选",
-        "points": 2,
-        "stem": "以下关于 C 语言 main 函数的说法，正确的是（ ）。",
-        "options": ["A. 程序必须从 main 函数开始执行", "B. main 函数必须返回 void", "C. main 函数可以没有参数也不能有返回值", "D. 一个程序里必须有多个 main 函数"],
-        "answer": "A",
-        "analysis": "C 程序从 main 函数开始执行；main 的返回类型通常为 int，可以带参数。",
-        "cause": "待补充错因",
-        "kpCodes": ["C1"]
-      },
-      {
-        "qno": "2",
-        "type": "多选",
-        "points": 4,
-        "stem": "下列关于指针的说法，正确的有（ ）。",
-        "options": ["A. 指针变量存放地址", "B. 指针可以指向同一个类型的变量", "C. 指针变量的类型和它所指向的类型一定相同", "D. 空指针可以用 NULL 表示"],
-        "answer": "ABD",
-        "analysis": "指针变量存放地址，可指向同类型对象，空指针一般用 NULL 表示；void* 可以指向任意类型。",
-        "cause": "待补充错因",
-        "kpCodes": []
-      },
-      {
-        "qno": "3",
-        "type": "判断",
-        "points": 1,
-        "stem": "数组名作为函数实参时，传递的是数组首元素的地址。",
-        "options": ["A. 对", "B. 错"],
-        "answer": "A",
-        "analysis": "数组名作实参时退化为首元素地址。",
-        "cause": "待补充错因",
-        "kpCodes": []
-      }
-    ]
-  }
-]
+{
+  "papers": [
+    {
+      "title": "C语言 · 文本导入示例卷",
+      "subject": "C语言",
+      "kind": "导入整卷",
+      "date": "2026-12-28",
+      "description": "示例：把 title/subject/questions 换成你自己的内容即可。",
+      "questions": [
+        {
+          "qno": "1",
+          "type": "单选",
+          "points": 2,
+          "stem": "以下关于 C 语言 main 函数的说法，正确的是（ ）。",
+          "options": ["A. 程序必须从 main 函数开始执行", "B. main 函数必须返回 void", "C. main 函数可以没有参数也不能有返回值", "D. 一个程序里必须有多个 main 函数"],
+          "answer": "A",
+          "analysis": "C 程序从 main 函数开始执行；main 的返回类型通常为 int，可以带参数。",
+          "cause": "待补充错因",
+          "kpCodes": ["DEMO-K1"]
+        },
+        {
+          "qno": "2",
+          "type": "多选",
+          "points": 4,
+          "stem": "下列关于指针的说法，正确的有（ ）。",
+          "options": ["A. 指针变量存放地址", "B. 指针可以指向同一个类型的变量", "C. 指针变量的类型和它所指向的类型一定相同", "D. 空指针可以用 NULL 表示"],
+          "answer": "ABD",
+          "analysis": "指针变量存放地址，可指向同类型对象，空指针一般用 NULL 表示；void* 可以指向任意类型。",
+          "cause": "待补充错因",
+          "kpCodes": []
+        },
+        {
+          "qno": "3",
+          "type": "判断",
+          "points": 1,
+          "stem": "数组名作为函数实参时，传递的是数组首元素的地址。",
+          "options": ["A. 对", "B. 错"],
+          "answer": "A",
+          "analysis": "数组名作实参时退化为首元素地址。",
+          "cause": "待补充错因",
+          "kpCodes": []
+        }
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "code": "DEMO-K1",
+      "subject": "C语言",
+      "title": "main 函数是 C 程序的入口",
+      "core": "C 程序从 main 函数开始执行；main 的返回类型通常写 int。",
+      "pitfall": "main 函数不是必须返回 void，也可以带参数 (int argc, char *argv[])。",
+      "related": "第 1 题",
+      "source": "C语言 · 文本导入示例卷",
+      "extra": "补充说明（可选字段，可删）"
+    },
+    {
+      "code": "DEMO-K2",
+      "subject": "C语言",
+      "title": "数组名作函数实参",
+      "core": "数组名作为函数实参时，会退化为指向首元素的指针，函数里修改数组元素会改到原数组。",
+      "pitfall": "数组长度不会自动传进去，要在函数参数里另传长度。",
+      "related": "第 3 题",
+      "source": "C语言 · 文本导入示例卷"
+    }
+  ]
+}
