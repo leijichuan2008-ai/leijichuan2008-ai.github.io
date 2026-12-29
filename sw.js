@@ -1,4 +1,4 @@
-const CACHE_NAME = 'study-station-v1.15.0';
+const CACHE_NAME = 'study-station-v1.16.0';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
